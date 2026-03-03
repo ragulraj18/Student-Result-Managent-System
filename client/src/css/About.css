@@ -1,0 +1,264 @@
+.about-page-content {
+  padding: 0;
+  max-width: 100%;
+}
+
+.about-hero {
+  background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+  color: white;
+  text-align: center;
+  padding: 80px 40px;
+}
+
+.about-hero h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin: 0 0 15px 0;
+}
+
+.about-hero p {
+  font-size: 20px;
+  margin: 0;
+  opacity: 0.95;
+}
+
+.about-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 50px 40px;
+}
+
+.about-section h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin: 0 0 20px 0;
+  padding-bottom: 15px;
+  border-bottom: 3px solid #3498db;
+}
+
+.about-section p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #555;
+  margin: 0;
+}
+
+.college-gallery-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 40px;
+}
+
+.college-gallery-section h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #2c3e50;
+  text-align: center;
+  margin: 0 0 40px 0;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.gallery-item {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.gallery-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+
+.gallery-image {
+  width: 100%;
+  height: 280px;
+  background: linear-gradient(135deg, #e8eef5 0%, #d5dde8 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.gallery-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+}
+
+.placeholder-text {
+  font-size: 20px;
+  font-weight: 600;
+  color: #7f8c8d;
+  z-index: 1;
+  position: relative;
+}
+
+.department-section {
+  background: #f8f9fa;
+  padding: 60px 40px;
+  margin-top: 40px;
+}
+
+.department-section h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #2c3e50;
+  text-align: center;
+  margin: 0 0 20px 0;
+  padding-bottom: 15px;
+  border-bottom: 3px solid #3498db;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.dept-intro {
+  max-width: 1200px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.dept-intro p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #555;
+}
+
+.dept-facilities {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.facility-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 0;
+}
+
+.facility-image {
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  background: linear-gradient(135deg, #e8eef5 0%, #d5dde8 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.facility-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+}
+
+.facility-image .placeholder-text {
+  z-index: 1;
+  position: relative;
+}
+
+.facility-info {
+  padding: 35px;
+}
+
+.facility-info h3 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #2c3e50;
+  margin: 0 0 15px 0;
+}
+
+.facility-info p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #666;
+  margin: 0 0 20px 0;
+}
+
+.facility-info ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.facility-info ul li {
+  font-size: 14px;
+  color: #555;
+  padding-left: 20px;
+  position: relative;
+}
+
+.facility-info ul li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #3498db;
+  font-weight: 700;
+}
+
+.grounds-section {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 40px 60px;
+}
+
+.grounds-section h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #2c3e50;
+  text-align: center;
+  margin: 0 0 40px 0;
+}
+
+@media (max-width: 768px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .facility-card {
+    grid-template-columns: 1fr;
+  }
+
+  .facility-info ul {
+    grid-template-columns: 1fr;
+  }
+
+  .department-section {
+    padding: 40px 20px;
+  }
+
+  .college-gallery-section {
+    padding: 40px 20px;
+  }
+
+  .grounds-section {
+    padding: 0 20px 40px;
+  }
+}
